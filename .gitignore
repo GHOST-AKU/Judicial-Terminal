@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*存档*.json
+qa-*.json
+tmp-*.json
